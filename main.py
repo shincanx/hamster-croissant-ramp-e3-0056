@@ -20,6 +20,18 @@ and copies the bytes, untouched, to entry.png inside the directory named by
 the MAKEFUN_OUTPUT_DIR environment variable. Standard library only; no
 decoding, no re-encoding, no network -- the PNG that was checked by eye is
 exactly the PNG that gets submitted.
+
+A note on the staging, because the composition does the arguing: the ramp
+runs diagonally from the hamster's braced hind feet at lower left up to the
+teapot doorway at upper right, so the eye climbs the same slope the pastry
+must climb. The croissant sits mid-ramp, neither rescued nor lost, which is
+what makes the scene a rescue rather than a feast. Its rope harness loops
+the widest part of the pastry and trails back to the hamster's forepaws,
+turning an impossible load into a believable one -- leverage, patience and
+a staircase of cookbooks nobody will ever need to open, since every spine
+is blank. The teapot nest answers the only question left: where is all this
+effort going? Into a warm, round, lamplit home that already has bedding
+tucked inside, waiting for breakfast to arrive.
 """
 
 import os
